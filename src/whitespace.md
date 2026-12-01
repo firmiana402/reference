@@ -29,9 +29,9 @@ r[lex.whitespace.intro]
 Whitespace is any non-empty string containing only characters that have the [`Pattern_White_Space`] Unicode property.
 
 r[lex.whitespace.token-sep]
-Rust is a "free-form" language, meaning that all forms of whitespace serve only to separate _tokens_ in the grammar, and have no semantic significance.
+Rust is a "free-form" language. Whitespace can separate _tokens_ in the grammar.
 
 r[lex.whitespace.replacement]
-A Rust program has identical meaning if each whitespace element is replaced with any other legal whitespace element, such as a single space character.
+Replacing whitespace can affect tokenization. For example, replacing the line feed immediately after a [non-doc line comment][grammar-LINE_COMMENT] with a space can make the following line part of the comment.
 
 [`Pattern_White_Space`]: https://www.unicode.org/reports/tr31/
